@@ -1,0 +1,1 @@
+I am a systems and software engineer with deep experience in Rust, C++, GPU computing, and database engines. I build high performance backends, analytical systems, and scalable SaaS products, and currently work on database acceleration, vector search, and distributed systems. Find my work below or visit https://neocraft.tech to collaborate.
